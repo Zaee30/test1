@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Rizky & Sakira</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Georgia',serif;}
+    html{scroll-behavior:smooth;}
+    body{
+      background:linear-gradient(to bottom,#faf6f2,#fff);
+      color:#3a1f1f;
+      line-height:1.8;
+      overflow-x:hidden;
+    }
+    header{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#5c0014,#800020,#d4af37);
+      color:white;
+      padding:40px 20px;
+    }
+    header h1{font-size:4rem;letter-spacing:3px;margin:15px 0;}
+    header p{font-size:1.2rem;}
+    section{max-width:1000px;margin:auto;padding:80px 20px;text-align:center;}
+    h2{font-size:2.2rem;color:#800020;margin-bottom:20px;}
+    .card{
+      background:#fff;
+      border:2px solid #d4af37;
+      border-radius:24px;
+      padding:40px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+    .names{font-size:2rem;font-weight:bold;color:#6b0f1a;margin:20px 0;}
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:14px 30px;
+      background:#800020;
+      color:#fff;
+      text-decoration:none;
+      border-radius:50px;
+      font-weight:bold;
+      transition:.3s;
+    }
+    .btn:hover{transform:scale(1.05);background:#5c0014;}
+    .countdown{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;}
+    .time-box{
+      background:#800020;
+      color:white;
+      padding:20px;
+      min-width:110px;
+      border-radius:20px;
+    }
+    .time-box h3{font-size:2rem;}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+    .gallery div{
+      height:260px;
+      border-radius:20px;
+      background:#f3e7dc;
+      border:2px dashed #d4af37;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .timeline p{margin:15px 0;}
+    input,textarea{
+      width:100%;
+      padding:14px;
+      margin-top:12px;
+      border:1px solid #ddd;
+      border-radius:14px;
+    }
+    textarea{min-height:120px;}
+    footer{
+      background:#6b0f1a;
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+      margin-top:40px;
+    }
+    .fade-up{opacity:0;transform:translateY(40px);transition:all .8s ease;}
+    .fade-up.show{opacity:1;transform:translateY(0);}
+    @media(max-width:768px){header h1{font-size:2.5rem;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <p>THE WEDDING OF</p>
+  <h1>RIZKY & SAKIRA</h1>
+  <p>06 JUNI 2026</p>
+</header>
+
+<section class="fade-up">
+  <h2>QS. Ar-Rum Ayat 21</h2>
+  <div class="card">
+    <p>“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Mempelai</h2>
+  <div class="card">
+    <div class="names">Rizky</div>
+    <p>Anak terakhir dari</p>
+    <p>Bapak Rozak & Ibu Yeni</p>
+    <br><br>
+    <div class="names">&</div>
+    <div class="names">Sakira</div>
+    <p>Anak pertama dari</p>
+    <p>Bapak Yuandri & Ibu Fithri</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Countdown Akad Nikah</h2>
+  <div class="card">
+    <div class="countdown">
+      <div class="time-box"><h3 id="days">0</h3><p>Hari</p></div>
+      <div class="time-box"><h3 id="hours">0</h3><p>Jam</p></div>
+      <div class="time-box"><h3 id="minutes">0</h3><p>Menit</p></div>
+      <div class="time-box"><h3 id="seconds">0</h3><p>Detik</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Akad Nikah</h2>
+  <div class="card">
+    <p><strong>06 Juni 2026</strong></p>
+    <p>08.00 WIB</p>
+    <p>Masjid Daaruth Thayyibah, Tangerang</p>
+    <p>WM5J+78M, Jatimulya, Kec. Kosambi, Kabupaten Tangerang, Banten 15211</p>
+    <a href="#" class="btn">Lihat Lokasi Maps</a>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Gallery Prewedding</h2>
+  <div class="gallery">
+    <div>Foto 1</div>
+    <div>Foto 2</div>
+    <div>Foto 3</div>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Love Story</h2>
+  <div class="card timeline">
+    <p><strong>Awal Bertemu</strong><br>Perjalanan cinta dimulai dengan pertemuan sederhana.</p>
+    <p><strong>Lamaran</strong><br>Dengan niat baik, menuju hubungan yang lebih serius.</p>
+    <p><strong>Menikah</strong><br>06 Juni 2026 menjadi awal kisah selamanya.</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Wedding Gift</h2>
+  <div class="card">
+    <p><strong>Bank Mandiri</strong></p>
+    <p id="rekening">09862716837194</p>
+    <p>a.n. Sakira</p>
+    <button class="btn" onclick="copyRekening()">Copy Rekening</button>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>RSVP & Ucapan Doa</h2>
+  <div class="card">
+    <input type="text" placeholder="Nama Anda">
+    <textarea placeholder="Tulis ucapan dan doa terbaik..."></textarea>
+    <a href="#" class="btn">Kirim Ucapan</a>
+  </div>
+</section>
+
+<footer>
+  <p>Terima kasih atas doa, restu, dan kehadirannya ✨</p>
+</footer>
+
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const targetDate = new Date('June 06, 2026 08:00:00').getTime();
+setInterval(()=>{
+  const now = new Date().getTime();
+  const distance = targetDate - now;
+  document.getElementById('days').innerText = Math.floor(distance/(1000*60*60*24));
+  document.getElementById('hours').innerText = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+  document.getElementById('minutes').innerText = Math.floor((distance%(1000*60*60))/(1000*60));
+  document.getElementById('seconds').innerText = Math.floor((distance%(1000*60))/1000);
+},1000);
+
+function copyRekening(){
+  navigator.clipboard.writeText(document.getElementById('rekening').innerText);
+  alert('Nomor rekening berhasil disalin');
+}
+
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('show');}
+  });
+});
+
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
